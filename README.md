@@ -1,0 +1,1 @@
+# Namaz-Time-Manager-Privacy-Policy
